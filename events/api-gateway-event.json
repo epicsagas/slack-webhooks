@@ -1,0 +1,29 @@
+{
+  "body": "{\"message\":\"API Gateway test message\",\"channel\":\"api-logs\",\"username\":\"API Bot\",\"icon_emoji\":\":rocket:\"}",
+  "resource": "/slack",
+  "path": "/slack",
+  "httpMethod": "POST",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "queryStringParameters": null,
+  "pathParameters": null,
+  "stageVariables": null,
+  "requestContext": {
+    "accountId": "123456789012",
+    "apiId": "1234567890",
+    "protocol": "HTTP/1.1",
+    "httpMethod": "POST",
+    "path": "/prod/slack",
+    "stage": "prod",
+    "requestId": "test-request-id",
+    "requestTime": "09/Jan/2024:12:34:56 +0000",
+    "requestTimeEpoch": 1704800096000,
+    "identity": {
+      "sourceIp": "127.0.0.1",
+      "userAgent": "Custom User Agent String"
+    }
+  },
+  "isBase64Encoded": false
+}

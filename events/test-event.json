@@ -1,0 +1,6 @@
+{
+  "message": "Hello from Slack webhook test!",
+  "channel": "alerts",
+  "username": "Test Bot",
+  "icon_emoji": ":robot_face:"
+}

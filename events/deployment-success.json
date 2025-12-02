@@ -1,0 +1,15 @@
+{
+  "text": "Deployment completed successfully",
+  "channel": "deployments",
+  "env": "production",
+  "app": "user-service",
+  "service": "api-gateway",
+  "level": "info",
+  "username": "Deploy Bot",
+  "icon_emoji": ":rocket:",
+  "extra": {
+    "Version": "v2.3.1",
+    "CommitHash": "a1b2c3d",
+    "DeployedBy": "github-actions"
+  }
+}

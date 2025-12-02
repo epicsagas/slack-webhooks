@@ -1,0 +1,15 @@
+{
+  "text": "Database connection pool exhausted",
+  "channel": "alerts",
+  "env": "production",
+  "app": "user-service",
+  "service": "api-gateway",
+  "level": "error",
+  "username": "Monitoring Bot",
+  "icon_emoji": ":warning:",
+  "extra": {
+    "Region": "ap-northeast-2",
+    "Instance": "i-0123456789abcdef",
+    "Pod": "user-service-7d8f9b5c4-x9z2w"
+  }
+}

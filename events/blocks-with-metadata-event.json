@@ -1,0 +1,69 @@
+{
+  "channel": "incidents",
+  "text": "Production Alert: High CPU Usage",
+  "env": "production",
+  "app": "backend-api",
+  "level": "warning",
+  "blocks": [
+    {
+      "type": "header",
+      "text": {
+        "type": "plain_text",
+        "text": "⚠️ Production Alert",
+        "emoji": true
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*High CPU Usage Detected*\nCPU usage has exceeded 85% for the last 5 minutes"
+      }
+    },
+    {
+      "type": "section",
+      "fields": [
+        {
+          "type": "mrkdwn",
+          "text": "*Environment:*\n🔴 Production"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Application:*\nbackend-api"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Current CPU:*\n87.3%"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Threshold:*\n85%"
+        }
+      ]
+    },
+    {
+      "type": "actions",
+      "elements": [
+        {
+          "type": "button",
+          "text": {
+            "type": "plain_text",
+            "text": "View Dashboard",
+            "emoji": true
+          },
+          "url": "https://monitoring.example.com/dashboard",
+          "style": "primary"
+        },
+        {
+          "type": "button",
+          "text": {
+            "type": "plain_text",
+            "text": "Acknowledge",
+            "emoji": true
+          },
+          "value": "ack_alert_123"
+        }
+      ]
+    }
+  ]
+}

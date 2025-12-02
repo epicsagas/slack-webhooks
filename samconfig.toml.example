@@ -1,0 +1,18 @@
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "slack-webhook-stack"
+s3_prefix = "slack-webhook"
+region = "ap-northeast-2"
+confirm_changeset = true
+capabilities = "CAPABILITY_IAM"
+resolve_s3 = true
+# Set your Secret ARN here
+parameter_overrides = "SecretArn=arn:aws:secretsmanager:REGION:ACCOUNT_ID:secret:slack/webhook-SECRET_ID"
+
+[default.build.parameters]
+cached = true
+parallel = true
+
+[default.global.parameters]
+region = "ap-northeast-2"

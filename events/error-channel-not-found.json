@@ -1,0 +1,6 @@
+{
+  "text": "This will fail because the channel doesn't exist in the secret",
+  "channel": "nonexistent-channel",
+  "username": "Error Test Bot",
+  "icon_emoji": ":warning:"
+}

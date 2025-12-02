@@ -1,0 +1,40 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+
+# Build artifacts
+/bin/
+/bootstrap
+/main
+/slack-webhook
+*.zip
+
+# AWS SAM
+.aws-sam/
+# Contains sensitive Secret ARN
+samconfig.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Deployment
+/dist/
+
+.history/

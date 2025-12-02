@@ -1,0 +1,39 @@
+{
+  "text": "Deployment Notification",
+  "channel": "deployments",
+  "username": "Deploy Bot",
+  "icon_emoji": ":rocket:",
+  "attachments": [
+    {
+      "color": "#36a64f",
+      "title": "Deployment Successful",
+      "title_link": "https://github.com/your-org/your-repo/deployments/123",
+      "text": "Your application has been deployed to production",
+      "fields": [
+        {
+          "title": "Environment",
+          "value": "Production",
+          "short": true
+        },
+        {
+          "title": "Version",
+          "value": "v2.5.3",
+          "short": true
+        },
+        {
+          "title": "Deployed By",
+          "value": "John Doe",
+          "short": true
+        },
+        {
+          "title": "Duration",
+          "value": "3m 42s",
+          "short": true
+        }
+      ],
+      "footer": "GitHub Actions",
+      "footer_icon": "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png",
+      "ts": 1704800096
+    }
+  ]
+}

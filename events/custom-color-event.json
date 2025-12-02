@@ -1,0 +1,10 @@
+{
+  "text": "Custom notification with specific color",
+  "channel": "general",
+  "env": "staging",
+  "app": "payment-service",
+  "level": "info",
+  "color": "#9C27B0",
+  "username": "Payment Bot",
+  "icon_emoji": ":credit_card:"
+}
