@@ -1,0 +1,7 @@
+{
+  "name": "slack-lambda-php-example",
+  "description": "PHP example for Slack Lambda integration",
+  "require": {
+    "aws/aws-sdk-php": "^3.0"
+  }
+}

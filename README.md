@@ -8,6 +8,16 @@
 
 High-performance AWS Lambda function written in Go for sending messages to Slack channels via webhook.
 
+## 📚 Documentation
+
+- **[Integration Guide](INTEGRATION.md)** - Complete API documentation and integration patterns
+  - Request/response formats
+  - Error handling and best practices
+  - Testing and troubleshooting
+- **[Code Examples](examples/)** - Ready-to-use client implementations in multiple languages
+  - Complete working examples with dependencies
+  - Quick start guides for each language
+
 ## Features
 
 - 🔐 **Multi-channel webhook support** - Each Slack channel has its own webhook URL stored securely in AWS Secrets Manager

@@ -38,3 +38,11 @@ Thumbs.db
 /dist/
 
 .history/
+
+# Examples dependencies
+examples/**/node_modules/
+examples/**/vendor/
+examples/**/target/
+examples/**/dist/
+examples/**/*.pyc
+examples/**/__pycache__/

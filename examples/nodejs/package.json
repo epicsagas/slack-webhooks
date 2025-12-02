@@ -1,0 +1,12 @@
+{
+  "name": "slack-lambda-nodejs-example",
+  "version": "1.0.0",
+  "description": "Node.js example for Slack Lambda integration",
+  "main": "slack-lambda-client.js",
+  "scripts": {
+    "start": "node slack-lambda-client.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-lambda": "^3.0.0"
+  }
+}

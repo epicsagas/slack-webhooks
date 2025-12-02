@@ -1,0 +1,17 @@
+{
+  "name": "slack-lambda-typescript-example",
+  "version": "1.0.0",
+  "description": "TypeScript example for Slack Lambda integration",
+  "main": "dist/slack-lambda-client.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/slack-lambda-client.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-lambda": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
